@@ -1,0 +1,5 @@
+1. [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
+2. [aws-doc](https://docs.aws.amazon.com/)
+3. [aws-sdk](https://github.com/aws/aws-cdk)
+4. [agentcore-cli](https://github.com/aws/agentcore-cli)
+5. [aws-cli](https://github.com/aws/aws-cli)
